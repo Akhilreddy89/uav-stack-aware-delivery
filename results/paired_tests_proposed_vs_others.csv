@@ -1,0 +1,17 @@
+set,vs,mean_gain,wilcoxon_p
+test,1 Static MQTT/TCP,1712.275,1.9073486328125e-06
+test,2 Static MQTT/QUIC,759.775,9.5367431640625e-06
+test,3 Static priority,943.475,9.5367431640625e-06
+test,4 Reactive goodput,195.325,8.20159912109375e-05
+test,5 EWMA proactive,307.45,2.6702880859375e-05
+test,7 Ablation: no hysteresis,0.475,0.39802471950693785
+test,8 Ablation: no B0,90.0,0.0001399457931085244
+test,9 Oracle,56.65,0.07329997545787738
+OOD,1 Static MQTT/TCP,1763.8,0.001953125
+OOD,2 Static MQTT/QUIC,995.5,0.001953125
+OOD,3 Static priority,1180.2,0.001953125
+OOD,4 Reactive goodput,261.3,0.009765625
+OOD,5 EWMA proactive,370.55,0.00390625
+OOD,7 Ablation: no hysteresis,-9.55,1.0
+OOD,8 Ablation: no B0,519.95,0.00390625
+OOD,9 Oracle,2.7,1.0
